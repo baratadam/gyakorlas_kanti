@@ -1,0 +1,1 @@
+# gyakorlas_kanti
